@@ -16,14 +16,11 @@ import java.util.List;
 @RestController
 @RequestMapping("/categories")
 @CrossOrigin
-public class CategoriesController
-{
+public class CategoriesController {
     private final CategoryService categoryService;
     private final ProductService productService;
 
-    public CategoriesController(CategoryService categoryService,
-                                ProductService productService)
-    {
+    public CategoriesController(CategoryService categoryService, ProductService productService) {
         this.categoryService = categoryService;
         this.productService = productService;
     }
@@ -41,17 +38,13 @@ public class CategoriesController
     }
 
     @GetMapping("/{categoryId}/products")
-    public List<Product> getProductsById(
-            @PathVariable int categoryId)
-    {
+    public List<Product> getProductsById(@PathVariable int categoryId) {
         return productService.search(categoryId, null, null, null);
     }
 
     @PostMapping
     @PreAuthorize("hasRole('ADMIN')")
-    public ResponseEntity<Category> addCategory(
-            @RequestBody Category category)
-    {
+    public ResponseEntity<Category> addCategory(@RequestBody Category category) {
         Category newCategory = categoryService.create(category);
 
         return ResponseEntity.status(HttpStatus.CREATED)
@@ -60,18 +53,13 @@ public class CategoriesController
 
     @PutMapping("/{id}")
     @PreAuthorize("hasRole('ADMIN')")
-    public Category updateCategory(
-            @PathVariable int id,
-            @RequestBody Category category)
-    {
+    public Category updateCategory(@PathVariable int id, @RequestBody Category category) {
         return categoryService.update(id, category);
     }
 
     @DeleteMapping("/{id}")
     @PreAuthorize("hasRole('ADMIN')")
-    public ResponseEntity<Void> deleteCategory(
-            @PathVariable int id)
-    {
+    public ResponseEntity<Void> deleteCategory(@PathVariable int id) {
         categoryService.delete(id);
 
         return ResponseEntity.noContent().build();
