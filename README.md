@@ -1,4 +1,5 @@
-# 
+# Video Game Store
+A simulation of a video game store
 <!-- HOW TO USE THIS TEMPLATE
      Save it as README.md at the root of your project, next to pom.xml. Replace every comment like this one
      with your own text; comments do not show on GitHub, so what you leave untouched shows as an empty heading.
@@ -9,6 +10,9 @@
      Example: A console app that keeps a store's inventory in a csv file and lets a clerk search it. -->
 
 ## Description of the Project
+A database connection with the user to be able to keep track of games stored.
+Allows admin to add to the games such as pricings and titles. 
+For users it places games in ways to replicate a store
 
 <!-- Three to five sentences. What the application does, who uses it, what problem it solves.
      Write it for someone who has never seen the workbook: a recruiter, a classmate, you in six months. -->
@@ -19,7 +23,6 @@
      images folder and keep the line below. If your project has no class diagram, delete this whole section,
      heading included. -->
 
-![Class Diagram](images/class-diagram.png)
 
 ## Features
 
@@ -29,6 +32,7 @@
      Example:
      - Shows every product in the store
      - Searches products by name (bonus) -->
+
 
 -
 -
