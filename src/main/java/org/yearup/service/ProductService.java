@@ -41,8 +41,7 @@ public class ProductService {
         return productRepository.save(product);
     }
 
-    public Product update(int productId, Product product)
-    {
+    public Product update(int productId, Product product) {
         Product existing = productRepository.findById(productId).orElseThrow();
 
         existing.setName(product.getName());
@@ -57,8 +56,7 @@ public class ProductService {
         return productRepository.save(existing);
     }
 
-    public void delete(int productId)
-    {
+    public void delete(int productId) {
         productRepository.deleteById(productId);
     }
 }
