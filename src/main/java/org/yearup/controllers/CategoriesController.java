@@ -25,6 +25,7 @@ public class CategoriesController {
         this.productService = productService;
     }
 
+    //Gather info
     @GetMapping
     public List<Category> getAll()
     {
@@ -42,6 +43,7 @@ public class CategoriesController {
         return productService.search(categoryId, null, null, null);
     }
 
+    //Places and allow specific authorization
     @PostMapping
     @PreAuthorize("hasRole('ADMIN')")
     public ResponseEntity<Category> addCategory(@RequestBody Category category) {
@@ -51,12 +53,14 @@ public class CategoriesController {
                 .body(newCategory);
     }
 
+    //Updates
     @PutMapping("/{id}")
     @PreAuthorize("hasRole('ADMIN')")
     public Category updateCategory(@PathVariable int id, @RequestBody Category category) {
         return categoryService.update(id, category);
     }
 
+    //Remove
     @DeleteMapping("/{id}")
     @PreAuthorize("hasRole('ADMIN')")
     public ResponseEntity<Void> deleteCategory(@PathVariable int id) {
