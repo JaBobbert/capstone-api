@@ -118,7 +118,7 @@ For users it places games in ways to replicate a store
 <!-- What helped you: the workbook, the week's hub pages, a tutorial, a documentation page. Real links. -->
 
 - Java YearUp Fall 2026 hub: <https://raymaroun.github.io/yearup-java-fall2026/>
--
+
 
 ## Author
 
