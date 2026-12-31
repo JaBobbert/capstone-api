@@ -33,10 +33,9 @@ For users it places games in ways to replicate a store
      - Shows every product in the store
      - Searches products by name (bonus) -->
 
-
--
--
--
+-Uses insomnia to put, update, and or delete items
+-Stores the items within workbench in SQL
+-Allows certain access for specific authority not just for all to change
 
 ## User Stories
 
@@ -44,8 +43,8 @@ For users it places games in ways to replicate a store
      As a [type of user], I want [some goal] so that [some reason].
      Same text as the cards on your GitHub project board. -->
 
-- As a ..., I want ..., so that ...
-- As a ..., I want ..., so that ...
+- As a user, I want to go through a video game list with prices, so that I can simulate a real-world experience
+- As a user, I want grant assess to be able to remove or keep inventory, so that I can keep track of what items are left in stock
 
 ## Setup
 
@@ -59,7 +58,7 @@ For users it places games in ways to replicate a store
 1. Clone this repository, or download it as a zip and unzip it.
 2. In IntelliJ: File > Open, pick the project folder (the one that holds `pom.xml`), press Open.
 3. Wait for IntelliJ to finish indexing (progress bar at the bottom).
-4. Open `src/main/java/com/pluralsight/YourMainClassName.java`. <!-- replace YourMainClassName with the class that has main -->
+4. Open `[ECommerceApplication.java](src/main/java/org/yearup/ECommerceApplication.java)`. <!-- replace YourMainClassName with the class that has main -->
 5. Right-click inside the file and choose Run 'YourMainClassName.main()'.
 
 ### Data and configuration
@@ -71,7 +70,8 @@ For users it places games in ways to replicate a store
      - `inventory.csv` sits at the project root, next to `pom.xml`. The program reads it at start.
      - `logs.txt` is created by the program at the project root on the first run. -->
 
--
+-Insomnia
+-SQL
 
 ## Technologies Used
 
@@ -94,9 +94,9 @@ For users it places games in ways to replicate a store
      Optional GIF: LICEcap (free, Windows and Mac, <https://www.cockos.com/licecap/>) records a region of the
      screen straight to a .gif. Keep it under 10 seconds and under 10 MB, save it into `images`. -->
 
-![Main menu](images/menu.png)
+![img.png](images/img.png)
 
-![One feature in action](images/feature.png)
+![img_2.png](images/img_2.png)
 
 ## A piece of code I am proud of
 
@@ -104,16 +104,14 @@ For users it places games in ways to replicate a store
      or three sentences: what it does and why you chose to write it that way. This is what you show on
      demo day and what you talk about in an interview. -->
 
-```java
-
-```
+![img_1.png](images/img_1.png)
 
 ## Future Work
 
 <!-- What you would add or fix next, one bullet each. Unfinished bonuses belong here. -->
 
--
--
+-Troubleshoot the other errors that are thrown 125/189
+-Make the user profile fully functional
 
 ## Resources
 
@@ -124,12 +122,11 @@ For users it places games in ways to replicate a store
 
 ## Author
 
-<!-- Your name and, if you like, your GitHub profile link. For a team workshop, one line per person with what each one built. -->
+<!-- Your name and, you like, your GitHub profile link. For a team workshop, one line per person with what each one built. -->
 
-- **Your Name**
+- **Jacob Davis**
 
 ## Thanks
 
 <!-- Optional. The people who helped: the instructor, a classmate who debugged with you, a mentor. -->
 
-- Thank you to ... for ...
