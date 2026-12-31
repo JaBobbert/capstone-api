@@ -24,8 +24,7 @@ public class CategoryService
         return categoryRepository.findAll();
     }
 
-    public Category getById(int categoryId)
-    {
+    public Category getById(int categoryId) {
         return categoryRepository.findById(categoryId)
                 .orElseThrow(() ->
                         new ResponseStatusException(HttpStatus.NOT_FOUND));
@@ -36,8 +35,7 @@ public class CategoryService
         return categoryRepository.save(category);
     }
 
-    public Category update(int categoryId, Category category)
-    {
+    public Category update(int categoryId, Category category) {
         Category existingCategory = getById(categoryId);
 
         existingCategory.setName(category.getName());
@@ -46,8 +44,7 @@ public class CategoryService
         return categoryRepository.save(existingCategory);
     }
 
-    public void delete(int categoryId)
-    {
+    public void delete(int categoryId) {
         Category existingCategory = getById(categoryId);
         categoryRepository.delete(existingCategory);
     }

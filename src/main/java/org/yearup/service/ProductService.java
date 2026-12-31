@@ -8,8 +8,7 @@ import java.math.BigDecimal;
 import java.util.List;
 
 @Service
-public class ProductService
-{
+public class ProductService {
     private final ProductRepository productRepository;
 
     public ProductService(ProductRepository productRepository)
@@ -17,8 +16,7 @@ public class ProductService
         this.productRepository = productRepository;
     }
 
-    public List<Product> search(Integer categoryId, BigDecimal minPrice, BigDecimal maxPrice, String subCategory)
-    {
+    public List<Product> search(Integer categoryId, BigDecimal minPrice, BigDecimal maxPrice, String subCategory) {
         List<Product> products = categoryId != null ? productRepository.findByCategoryId(categoryId) : productRepository.findAll();
 
         return products.stream()
@@ -38,8 +36,7 @@ public class ProductService
         return productRepository.findById(productId).orElse(null);
     }
 
-    public Product create(Product product)
-    {
+    public Product create(Product product) {
         product.setProductId(0);
         return productRepository.save(product);
     }
